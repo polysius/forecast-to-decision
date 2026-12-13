@@ -13,6 +13,15 @@ gas utility do, and how much does the forecast error cost? It is built in four m
 | M3 | Forecast-vs-actual variance analysis | Done, see [VARIANCE.md](VARIANCE.md) |
 | M4 | Excel workbook, Power BI model, business summary | Workbook, data model and summary done. The Power BI report is for the owner to build, see [powerbi/POWERBI_GUIDE.md](powerbi/POWERBI_GUIDE.md) |
 
+## Results at a glance
+
+- The optimised supply plan is $24M (0.5%) cheaper over three years than a rule of thumb ($5,053M against $5,077M).
+- It is $9M more expensive when storage must end each year as full as it began.
+- Revenue variance is split into price, mix, volume and weather.
+- An Excel workbook is included. The Power BI report is not built yet.
+
+Details and caveats are in STATS.md, OPTIMISATION.md and VARIANCE.md.
+
 ## Use case
 
 The spec offers two use cases. This project takes its default: natural gas demand and weather
